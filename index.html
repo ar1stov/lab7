@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Здоровое питание — Chunky’z Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+  <header class="header">
+    <img class="header__logo" src="img/logo.png" alt="Chunky’z Food">
+    <nav class="menu" aria-label="Меню">
+      <button popovertarget="breakfast">Завтрак</button>
+      <button popovertarget="lunch">Обед</button>
+      <button popovertarget="dinner">Ужин</button>
+    </nav>
+    <button class="header__bag" popovertarget="order">
+      <img src="img/bag.png" alt="Заказ">
+    </button>
+    <button class="header__burger" popovertarget="mobile">
+      <img src="img/menu.png" alt="Открыть меню">
+    </button>
+  </header>
+
+  <main class="hero">
+    <section class="hero__content">
+      <div class="hero__text">
+        <h1 class="hero__title">Утоли голод</h1>
+        <p class="hero__slogan">у нас вы можете вкусно и полезно подкрепиться за небольшую стоимость. Вкусно – не значит вредно.</p>
+      </div>
+      <button class="hero__button" popovertarget="order">Заказать</button>
+    </section>
+
+    <div class="dishes">
+      <div class="dishes__circle" aria-hidden="true">
+        <svg viewBox="0 0 562 562">
+          <circle cx="281" cy="281" r="280" fill="none" stroke="#98420c" stroke-width="2" stroke-dasharray="10 20"/>
+        </svg>
+        <img class="dishes__item dishes__item_1" src="img/779.png" alt="">
+        <img class="dishes__item dishes__item_2" src="img/781.png" alt="">
+        <img class="dishes__item dishes__item_3" src="img/781.png" alt="">
+        <img class="dishes__item dishes__item_4" src="img/780.png" alt="">
+        <img class="dishes__item dishes__item_5" src="img/777.png" alt="">
+        <img class="dishes__item dishes__item_6" src="img/786.png" alt="">
+        <img class="dishes__item dishes__item_7" src="img/784.png" alt="">
+        <img class="dishes__item dishes__item_8" src="img/783.png" alt="">
+        <img class="dishes__item dishes__item_9" src="img/785.png" alt="">
+        <img class="dishes__item dishes__item_10" src="img/777.png" alt="">
+      </div>
+      <img class="dishes__main" src="img/steak.png" alt="Стейк с картофелем, помидорами и брокколи">
+    </div>
+  </main>
+
+  <nav class="popup" id="mobile" popover>
+    <button popovertarget="breakfast">Завтрак</button>
+    <button popovertarget="lunch">Обед</button>
+    <button popovertarget="dinner">Ужин</button>
+  </nav>
+
+  <article class="popup" id="breakfast" popover>
+    <h2>Завтрак</h2>
+    <p>Салат с лососем и свежей зеленью</p>
+    <button class="hero__button" popovertarget="order">Заказать</button>
+  </article>
+  <article class="popup" id="lunch" popover>
+    <h2>Обед</h2>
+    <p>Стейк с картофелем и брокколи</p>
+    <button class="hero__button" popovertarget="order">Заказать</button>
+  </article>
+  <article class="popup" id="dinner" popover>
+    <h2>Ужин</h2>
+    <p>Лосось со спаржей</p>
+    <button class="hero__button" popovertarget="order">Заказать</button>
+  </article>
+  <aside class="popup" id="order" popover>
+    <h2>Заказ</h2>
+    <p>Это учебный сайт. Приём заказов отключён.</p>
+    <button class="hero__button" popovertarget="order">Закрыть</button>
+  </aside>
+</body>
+</html>
